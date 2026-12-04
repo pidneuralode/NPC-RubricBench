@@ -8,7 +8,7 @@ The commands below use the public example package. See the [input format](input-
 
 ### Generate candidate responses
 
-Local inference requires Linux and a CUDA environment supported by vLLM. Provide a Hugging Face checkpoint directory and a stable candidate ID. Local candidate generation uses a common configuration and a limit of 8,192 output tokens.
+Local inference requires Linux and a CUDA environment supported by vLLM. Provide a Hugging Face checkpoint directory and a stable candidate ID. The configured limit for candidate generation is 8,192 output tokens.
 
 ```bash
 python -m pip install -e '.[inference]'

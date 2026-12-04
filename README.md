@@ -2,7 +2,7 @@
 
 # NPC-RubricBench
 
-**Patient-specific rubric-based evaluation of large language models across longitudinal cancer care**
+**Evaluating LLMs across cancer care pathways with patient-specific rubrics**
 
 [![arXiv preprint](https://img.shields.io/badge/arXiv-2610.35847-A62B43?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.35847)
 [![Public example package](https://img.shields.io/badge/Examples-30%20questions-427568?style=flat-square)](examples/evaluation_package.json)
@@ -17,11 +17,11 @@ NPC-RubricBench evaluates clinical reasoning across six phases of nasopharyngeal
 
 | Patients | Patient–phase units | Rubric criteria | Evaluated models |
 | :---: | :---: | :---: | :---: |
-| 405 | 941 | 17,688 | 30 |
+| 385 | 919 | 17,219 | 30 |
 
 [![Figure 1, all four panels. Cohort and longitudinal pathway, clinical scenarios, example rubrics and outcome levels, and rubric counts by phase and dimension.](assets/benchmark-overview.png)](assets/benchmark-overview.png)
 
-*Figure 1. Benchmark design and composition across the six care phases.* [arXiv figure and caption](https://arxiv.org/pdf/2610.35847v2#page=3)
+*Figure 1. Benchmark design and composition across the six care phases, from the current manuscript.*
 
 | Dimension | What it evaluates |
 | --- | --- |
@@ -65,6 +65,8 @@ The Qwen3.6-27B recipe uses full-parameter SFT with LLaMA-Factory. The training 
 ![Figure 4. Aggregate omission and error rates by clinical phase and representative model.](assets/failure-patterns.png)
 
 ## Citation
+
+This BibTeX entry cites the public arXiv preprint.
 
 ```bibtex
 @article{zhang2026npcrubricbench,
