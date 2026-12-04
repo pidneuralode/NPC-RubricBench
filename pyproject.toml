@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "npc-rubricbench"
+version = "0.1.0"
+description = "Text evaluation and judge training for NPC-RubricBench"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+inference = ["vllm==0.19.1"]
+merge = ["numpy>=1.26", "safetensors>=0.5", "torch>=2.6"]
+
+[project.scripts]
+npc-rubricbench = "npc_rubricbench.cli:main"
+
+[tool.setuptools.package-data]
+npc_rubricbench = ["prompts/*.txt"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 105
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
